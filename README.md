@@ -32,7 +32,7 @@ sudo apt install -y python3 python3-venv python3-pip git xclip
 # Optional alternative clipboard provider:
 sudo apt install -y xsel
 
-git clone https://github.com/YOUR_USERNAME/who-is-my-password.git
+git clone https://github.com/mr-elliot-dev/who-is-my-password
 cd who-is-my-password
 
 python3 -m venv .venv
