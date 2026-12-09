@@ -98,18 +98,6 @@ python -m pytest -q
 7. Settings
 8. About
 9. Exit
-
-## GitHub publishing
-
-```bash
-git init
-git add .
-git commit -m "Release Who Is My Password v1.0.0"
-git branch -M main
-git remote add origin git@github.com:YOUR_USERNAME/who-is-my-password.git
-git push -u origin main
-```
-
 Create a GitHub release tagged `v1.0.0`. Never upload `~/.local/share/who-is-my-password/`, real passwords, personal audit inputs, or test vaults.
 
 ## Version
